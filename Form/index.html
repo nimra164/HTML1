@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Simple Plain HTML Form</title>
+  </head>
+  <body>
+    <h1>Contact Form</h1>
+
+    <form>
+      <p>
+        <label for="name">Full Name:</label><br>
+        <input id="name" name="name" type="text" required>
+      </p>
+
+      <p>
+        <label for="email">Email:</label><br>
+        <input id="email" name="email" type="email" required>
+      </p>
+
+      <p>
+        <label for="topic">Topic:</label><br>
+        <select id="topic" name="topic" required>
+          <option value="">-- Select --</option>
+          <option>General</option>
+          <option>Support</option>
+          <option>Billing</option>
+          <option>Feedback</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+      </p>
+
+      <p>
+        <button type="submit">Submit</button>
+      </p>
+    </form>
+  </body>
+</html>
